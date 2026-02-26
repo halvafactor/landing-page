@@ -2,6 +2,8 @@ body {
     height: 100vh;
     display: flex;
     flex-direction: column;
+    font-family: "Roboto", sans-serif;
+    box-sizing: border-box;
 }
 
 ul {
@@ -9,15 +11,32 @@ ul {
     margin: 0;
 }
 
+.intro {
+    color: #F9FAF8;
+    margin: 0;
+    background-color: #1F2937;
+    padding: 48px;
+}
+
 .header {
     display: flex;
     justify-content: space-between;
     align-content: flex-start;
-    gap: 12px;
+    gap: 24px; 
 }
 
 .hero {
     display: flex;
     justify-content: space-between;
     align-items: flex-start;
+    gap: 12px;
+}
+
+.button {
+    background-color: #3882F6;
+    border: none;
+    text-align: center;
+    color: #F9FAF8;
+    padding: 8px 32px;
+    border-radius: 5px;
 }
