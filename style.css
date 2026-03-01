@@ -1,5 +1,5 @@
 * {
-    font-family: "Roboto", sans-serif;
+    font-family: Roboto, Helvetica, Arial, ui-sans-serif;
     box-sizing: border-box;
 }
 
@@ -144,17 +144,30 @@ ul {
 .call h2 {
     color: #F9FAF8;
     position: relative;
-    top: 20px;
+    top: 8px;
 }
 
 .call p {
     color: #E5E7EB;
     font-size: 18px;
     position: relative;
-    top: 0px;
+    top: -5px;
 }
 
 .action .button {
     border: solid 2px #F9FAF8;
     align-self: center;
+}
+
+.footer {
+    background-color: #1F2937;
+    margin: 0;
+    align-content: center;
+    text-align: center;
+    padding: 25px;
+}
+
+.footer p {
+    color: #E5E7EB;
+    font-size: 17;
 }
